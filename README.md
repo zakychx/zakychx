@@ -31,8 +31,8 @@ Here you can explore my projects, from first experiments to real-world applicati
 ---
 
 ## 📫 Contact
-- Telegram: [@your_telegram](https://t.me/your_telegram)
-- Email: your_email@example.com
+- Telegram: [@lvzakychx](https://t.me/lvzakychx)
+- Email: zakychx@gmail.com
 
 ---
 
